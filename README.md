@@ -115,7 +115,7 @@ mashiro-desktop-pet/
 ├─ Build.cmd / Start.cmd / Stop.cmd / Test.cmd
 └─ README.md / README.en.md
 ```
-
+感谢喜欢真白的同志们支持
 ## 致谢与使用范围
 
 角色来自《樱花庄的宠物女孩》。角色相关权益归原权利人所有。本项目使用 AI 辅助制作素材，与原作方及 OpenAI 无官方关联。动作构思参考了 [Vaidurya11/codex-pet-mashiro](https://github.com/Vaidurya11/codex-pet-mashiro)。本仓库未附开源许可证。
